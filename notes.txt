@@ -1,0 +1,52 @@
+LABORATORY WORK 1 — SETTING UP THE DEVELOPMENT ENVIRONMENT
+============================================================
+
+Repository: https://github.com/oojoseph67/basics-backend-lab01-setup
+Initial code commit: 3ed92f1
+
+WHAT WAS BUILT
+--------------
+A self-contained Kotlin/JVM project named `backend-course` created with the Gradle 8.5
+wrapper and Kotlin 1.9.22. `src/main/kotlin/Main.kt` prints:
+    Hello, Kotlin Backend Development!
+
+HOW TO RUN
+----------
+    ./gradlew -q run --console=plain
+
+Verified output:
+    Hello, Kotlin Backend Development!
+
+ENVIRONMENT
+-----------
+- IntelliJ IDEA 2026.2 used as the IDE; project opened and Gradle-synced.
+- JDK 17 (OpenJDK 17.0.21.1) made available to IntelliJ and to Gradle:
+  installed with `brew install openjdk@17` and symlinked into
+  ~/Library/Java/JavaVirtualMachines/openjdk-17.jdk.
+- `gradle.properties` sets `org.gradle.java.home` to the Homebrew JDK 17 so the
+  built-in terminal and Gradle daemon use JDK 17 automatically.
+- `java -version` in the IntelliJ terminal confirms 17.0.21.1.
+
+SCREENSHOTS (IntelliJ window only)
+----------------------------------
+- screenshots/01-java-version.png  — Main.kt open; IntelliJ terminal shows
+  `java -version` reporting OpenJDK 17.0.21.1 and the Gradle/Kotlin versions.
+- screenshots/02-run-output.png    — Main.kt open; terminal shows
+  `./gradlew -q run --console=plain` printing the expected Hello message.
+
+DELIVERABLES CHECKLIST
+----------------------
+[x] Kotlin project with Gradle wrapper (8.5) and Kotlin 1.9.22
+[x] Project imported and built in IntelliJ IDEA
+[x] JDK 17 installed and verified with `java -version`
+[x] First Kotlin program runs and prints the required message
+[x] Screenshots of `java -version` and program output (IntelliJ window only)
+[x] README.md
+[x] notes.txt (this file)
+[x] Public GitHub repository pushed
+
+DEVIATIONS / NOTES
+------------------
+- Handout suggests installing a JDK 17 manually; OpenJDK 17 was installed via
+  Homebrew instead and wired into IntelliJ/Gradle as described above.
+- No other deviations from the handout.
